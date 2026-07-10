@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestij Maju - One-Stop Mortgage Services & Property Loans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        }
+        .accent-blue {
+            color: #1d4ed8;
+        }
+        .bg-accent-light {
+            background-color: #f0fdf4;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <header class="sticky top-0 z-50 bg-white shadow-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="flex items-end space-x-1 h-10">
+                    <div class="w-2 h-6 bg-blue-300 rounded-t"></div>
+                    <div class="w-3 h-10 bg-blue-900 rounded-t"></div>
+                    <div class="w-2.5 h-8 bg-blue-600 rounded-t"></div>
+                    <div class="w-1.5 h-5 bg-blue-400 rounded-t"></div>
+                </div>
+                <div>
+                    <span class="text-2xl font-bold tracking-tight text-blue-950 block leading-none">Prestij <span class="text-blue-700">Maju</span></span>
+                    <span class="text-[10px] text-slate-500 tracking-widest uppercase font-semibold block mt-1">Sdn Bhd (Licensed Lender)</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#advantages" class="text-sm font-medium text-slate-600 hover:text-blue-700 transition">Why Choose Us</a>
+                <a href="#criteria" class="text-sm font-medium text-slate-600 hover:text-blue-700 transition">Financing Criteria</a>
+                <a href="#process" class="text-sm font-medium text-slate-600 hover:text-blue-700 transition">How to Apply</a>
+                <a href="#faq" class="text-sm font-medium text-slate-600 hover:text-blue-700 transition">FAQ</a>
+            </div>
+            <div>
+                <a href="https://wa.me/#" target="_blank" class="inline-flex items-center justify-center px-5 py-2.5 border border-transparent text-sm font-semibold rounded-lg text-white bg-blue-700 hover:bg-blue-800 shadow-sm transition-all transform hover:-translate-y-0.5">
+                    <i class="fab fa-whatsapp mr-2 text-lg"></i> Apply via WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="brand-gradient text-white relative overflow-hidden py-20 lg:py-28">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/30 tracking-wide uppercase">
+                    <i class="fas fa-shield-alt mr-1.5"></i> Licensed Money Lender in Malaysia
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                    One-Stop Mortgage Services — Property Loans & Refinance
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 max-w-2xl font-light">
+                    Bank doesn't approve? Let us offer you a tailor-made loan solution. Unlock your property's equity to quickly meet urgent financial needs without rigid Bank Negara structural stress tests.
+                </p>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 text-sm">
+                    <div class="flex items-center space-x-2 bg-slate-800/40 p-3 rounded-lg border border-slate-700/30">
+                        <i class="fas fa-bolt text-amber-400 text-lg"></i>
+                        <span>3-Days Quick Approval</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-slate-800/40 p-3 rounded-lg border border-slate-700/30">
+                        <i class="fas fa-file-invoice-dollar text-emerald-400 text-lg"></i>
+                        <span>No Income Proof Required</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-slate-800/40 p-3 rounded-lg border border-slate-700/30 col-span-2 sm:col-span-1">
+                        <i class="fas fa-percentage text-blue-400 text-lg"></i>
+                        <span>Rates From 12% p.a.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5">
+                <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Check Loan Eligibility</h3>
+                    <p class="text-xs text-slate-500 mb-6">Receive an initial evaluation from our property financing experts within 24 hours.</p>
+                    <form class="space-y-4" onsubmit="event.preventDefault();">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Estimated Property Value (RM)</label>
+                            <input type="number" placeholder="e.g. 1000000" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-blue-600 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Requested Loan Amount (RM)</label>
+                            <input type="number" placeholder="e.g. 500000" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-blue-600 transition">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Your Name</label>
+                                <input type="text" placeholder="Full Name" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-blue-600 transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Contact Number</label>
+                                <input type="tel" placeholder="Mobile No." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-blue-600 transition">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-3.5 px-4 rounded-lg shadow transition duration-200 text-sm mt-2">
+                            Get Preliminary Results Now
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-100 border-b border-slate-200 py-6">
+        <div class="max-w-7xl mx-auto px-4 text-center sm:flex sm:justify-between sm:items-center text-slate-600 text-sm font-medium space-y-2 sm:space-y-0">
+            <div><i class="fas fa-check-circle text-blue-700 mr-1.5"></i> Fully Compliant with Local Regulations</div>
+            <div><i class="fas fa-check-circle text-blue-700 mr-1.5"></i> Absolute Transparency - Zero Hidden Fees</div>
+            <div><i class="fas fa-check-circle text-blue-700 mr-1.5"></i> Financing Capital Limits up to RM10 Million</div>
+        </div>
+    </section>
+
+    <section id="advantages" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Our Core Strengths</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Why Choose PRESTIJ MAJU?</h2>
+                <p class="text-slate-600">We offer highly resilient capital access alternative to traditional banking structures, optimized entirely around property values.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-shadow duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl font-bold">01</div>
+                    <h3 class="text-xl font-bold text-slate-900">Strong Capital & Reputable Compliance</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        We adhere stringently to principles of compliance and absolute corporate transparency. Our clear contractual terms specify exactly what your conditions are with completely zero hidden fees, providing you with a stable and reliable financial backing.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-shadow duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl font-bold">02</div>
+                    <h3 class="text-xl font-bold text-slate-900">Express Approval & Rapid Disbursement</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        By leveraging optimized processing strategies to streamline the underwriting mechanics, you can submit your details online and, once finalized, secure cash disbursement in as fast as 30 Days—promptly resolving liquidity challenges.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-shadow duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl font-bold">03</div>
+                    <h3 class="text-xl font-bold text-slate-900">Highly Flexible Mortgage Specialization</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Unstable self-employment? No traditional proof of income? High age demographics? We tailor custom security architectures directly to you, bypassing standard multi-week rigid bank assessments completely.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Who We Help</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Tailored Solutions for Real Scenarios</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="text-blue-700 mb-4 text-2xl"><i class="fas fa-store"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Self-Employed, SMEs & Freelancers</h4>
+                        <p class="text-sm text-slate-600">Struggling to pass bank stress tests without standard monthly payslips, fixed payroll documentation, or corporate tax filings?</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-blue-700 uppercase tracking-wider">Solution: Evaluated purely on property asset values &rarr;</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="text-blue-700 mb-4 text-2xl"><i class="fas fa-hourglass-half"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Owners Seeking Urgent Capital</h4>
+                        <p class="text-sm text-slate-600">Need rapid, large-scale capital deployment for inventory stock procurement, facility renovations, or business emergencies where banks take too long?</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-blue-700 uppercase tracking-wider">Solution: 3-Day fast tracking &rarr;</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="text-blue-700 mb-4 text-2xl"><i class="fas fa-exclamation-triangle"></i></div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Poor CTOS / CCRIS Credit History</h4>
+                        <p class="text-sm text-slate-600">Turned away or completely rejected by traditional banking corporations due to temporary late payments or high credit card leverage balances?</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-blue-700 uppercase tracking-wider">Solution: Clean restart based on equity &rarr;</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="criteria" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Product Scope</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Product Criteria & Qualifications</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Property loans are clean financing solutions secured directly by real estate. Any legitimate owner holding a legal local title can successfully unlock their remaining equity value for immediate cash flow usage without disturbing current bank mortgages.
+                    </p>
+                    
+                    <div class="bg-red-50 border-l-4 border-red-600 p-4 rounded-r-lg">
+                        <div class="flex items-start">
+                            <i class="fas fa-user-slash text-red-600 mt-0.5 mr-3"></i>
+                            <div>
+                                <h5 class="text-sm font-bold text-red-950">Absolute Eligibility Restriction</h5>
+                                <p class="text-xs text-red-800 mt-1">Applicants currently listed under active bankruptcy proceedings are strictly NOT allowed to apply.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-900 text-slate-100 rounded-2xl overflow-hidden shadow-xl">
+                        <div class="p-6 bg-slate-800 border-b border-slate-700 flex justify-between items-center">
+                            <span class="font-bold text-sm uppercase tracking-wider text-blue-400">Secure Financing Summary Matrix</span>
+                            <span class="text-xs bg-blue-500/20 text-blue-300 px-2.5 py-1 rounded font-medium">Peninsular Malaysia</span>
+                        </div>
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-700/50 bg-slate-800/30 text-xs uppercase tracking-wider text-slate-400">
+                                    <th class="p-4 font-bold">Parameters</th>
+                                    <th class="p-4 font-bold">Prestij Maju Specifications</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-800">
+                                    <td class="p-4 text-slate-400 font-medium">Maximum Loan Value</td>
+                                    <td class="p-4 font-semibold text-white">Up to RM10 Million (Combined loan ratio up to 60% of valuation)</td>
+                                </tr>
+                                <tr class="border-b border-slate-800">
+                                    <td class="p-4 text-slate-400 font-medium">Interest Rates</td>
+                                    <td class="p-4 font-semibold text-emerald-400">Starting from 12% Per Annum</td>
+                                </tr>
+                                <tr class="border-b border-slate-800">
+                                    <td class="p-4 text-slate-400 font-medium">Loan Tenure</td>
+                                    <td class="p-4 text-slate-200">Up to 10 Years (With annual renewals subject to no adverse records)</td>
+                                </tr>
+                                <tr class="border-b border-slate-800">
+                                    <td class="p-4 text-slate-400 font-medium">Eligible Properties</td>
+                                    <td class="p-4 text-slate-200 text-xs">Completed unencumbered standard built Commercial, Residential, Industrial, or Land properties.</td>
+                                </tr>
+                                <tr class="border-b border-slate-800">
+                                    <td class="p-4 text-slate-400 font-medium">Leasehold Minimums</td>
+                                    <td class="p-4 text-slate-200">Minimum remaining lease of 60 Years at application time.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 text-slate-400 font-medium">Upfront Costs</td>
+                                    <td class="p-4 text-slate-300 text-xs">Legal and valuation fees can be completely consolidated into the loan package.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-20 lg:py-28 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-400">Streamlined Process</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Complete Your Application in a Few Simple Steps</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/40 relative">
+                    <span class="absolute -top-5 left-6 text-5xl font-extrabold text-blue-500/20 select-none">01</span>
+                    <h4 class="text-lg font-bold mb-2 mt-2 text-white">1-Min Online Form</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Fill out the basic inquiry framework on our online system or directly upload property criteria info via WhatsApp/Email.</p>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/40 relative">
+                    <span class="absolute -top-5 left-6 text-5xl font-extrabold text-blue-500/20 select-none">02</span>
+                    <h4 class="text-lg font-bold mb-2 mt-2 text-white">3-Days Feedback</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Processed instantly by real estate valuation specialists to provide structured preliminary approval terms within 3 business days.</p>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/40 relative">
+                    <span class="absolute -top-5 left-6 text-5xl font-extrabold text-blue-500/20 select-none">03</span>
+                    <h4 class="text-lg font-bold mb-2 mt-2 text-white">Document Verify</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Provide registration documentation, IDs, 6-month bank logs, and copy of title (Individual/Strata) for localized underwriting evaluation.</p>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/40 relative">
+                    <span class="absolute -top-5 left-6 text-5xl font-extrabold text-blue-500/20 select-none">04</span>
+                    <h4 class="text-lg font-bold mb-2 mt-2 text-white">30-Days Payout</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Sign physical contracts and clear validation workflows. Capital gets wired directly to business bank accounts in under 30 days total.</p>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-slate-800 rounded-xl p-6 border border-slate-700 max-w-4xl mx-auto">
+                <h4 class="text-md font-bold text-blue-400 uppercase tracking-wider mb-4"><i class="fas fa-folder-open mr-2"></i> Required Documents Checklist</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-300">
+                    <div class="flex items-center"><i class="fas fa-check text-blue-500 mr-2 text-xs"></i> Company Registration Documents / Forms</div>
+                    <div class="flex items-center"><i class="fas fa-check text-blue-500 mr-2 text-xs"></i> Latest 6-Months Company Bank Statement</div>
+                    <div class="flex items-center"><i class="fas fa-check text-blue-500 mr-2 text-xs"></i> Copy of all Director(s) NRIC/Passport</div>
+                    <div class="flex items-center"><i class="fas fa-check text-blue-500 mr-2 text-xs"></i> Copy of Property Title (Individual or Strata Title)</div>
+                </div>
+                <p class="text-[11px] text-slate-400 mt-4 italic">*Note: Additional supporting financial documentation might be requested for financing packages scaling above RM500,000.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Answering Questions</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition focus:outline-none" onclick="toggleFaq(this)">
+                        <span>What type of properties can be financed under this product?</span>
+                        <i class="fas fa-chevron-down text-slate-400 text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50/30">
+                        <div class="p-6 text-sm text-slate-600 leading-relaxed space-y-2">
+                            <p>To qualify for Property-Backed Secured Financing, the asset must comply with these markers:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                mini-lease minimums of 60 years remaining at submission.
+                                <li>Property must be located natively within Peninsular Malaysia (Northern, Central, or Southern regions).</li>
+                                <li>Eligible configurations include standard built commercial, standard design residential units, industrial factories, and commercial/residential parcels.</li>
+                                <li>Applicable purely to completed unencumbered items possessing complete Certificate of Fitness (CF) or CCC.</li>
+                                <li>Outstanding mortgage debt profiles must register strictly below 25% of overall market value.</li>
+                                <li class="text-red-700 font-medium">Financing cannot be deployed towards property acquisition purchases.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition focus:outline-none" onclick="toggleFaq(this)">
+                        <span>What is the maximum loan amount for Property Loan?</span>
+                        <i class="fas fa-chevron-down text-slate-400 text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50/30">
+                        <div class="p-6 text-sm text-slate-600 leading-relaxed">
+                            Your precise credit limits depend heavily on current third-party asset evaluations and underlying loan balances. Prestij Maju offers high financing solutions scaling up to a combined loan ratio of 60% of formal valuations, up to a maximum cap threshold of RM10 Million.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Can legal and valuation fees be included in the financing?</span>
+                        <i class="fas fa-chevron-down text-slate-400 text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50/30">
+                        <div class="p-6 text-sm text-slate-600 leading-relaxed">
+                            Yes, legal processing fees and asset valuation costs can be fully incorporated directly inside the loan aggregate structure, offering borrowers the convenience of consolidating upfront layout expenses into a single consolidated package.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50/50 transition focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Are individuals with current bankruptcy history eligible?</span>
+                        <i class="fas fa-chevron-down text-slate-400 text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50/30">
+                        <div class="p-6 text-sm text-slate-700 bg-red-50/40 font-medium">
+                            No. Active bankruptcy profiles or legal insolvency statuses are completely barred from processing. All applicants must show regular uncompromised status to clear local compliance parameters.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 text-xs border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
+            <div class="md:col-span-5 space-y-3">
+                <span class="text-base font-bold text-white tracking-wide block">PRESTIJ MAJU SDN BHD</span>
+                <p class="leading-relaxed text-slate-500">
+                    Registered Licensed Money Lender operating under strict corporate transparency boundaries in Malaysia. Specialized in delivering swift property-secured financial capital to SMEs, freelancers, and business entities.
+                </p>
+            </div>
+            <div class="md:col-span-4 space-y-2">
+                <span class="text-xs uppercase font-bold text-slate-300 tracking-wider block">Operational Timeline</span>
+                <p>Mortgage approval actions occur exclusively during corporate office hours from Monday through Friday (Excluding Saturdays, Sundays, and regional Public Holidays).</p>
+            </div>
+            <div class="md:col-span-3 space-y-2">
+                <span class="text-xs uppercase font-bold text-slate-300 tracking-wider block">Legal Info</span>
+                <p>&copy; 2026 Prestij Maju Sdn Bhd. All rights reserved.</p>
+                <p class="text-[10px] text-slate-600">All processing, terms, and final currency disbursements remain subject to definitive internal credit underwriting parameters.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                content.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                // Close other visible panels first (Optional GICL style)
+                document.querySelectorAll('#faq .max-h-0').forEach(p => {
+                    if(p !== content) {
+                        p.style.maxHeight = '0px';
+                        p.previousElementSibling.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>
